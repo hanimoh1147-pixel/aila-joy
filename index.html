@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AILA-JOY | Preview</title>
+<style>
+:root{--bg:#080808;--panel:#151515;--gold:#d4af37;--red:#c00000;--purple:#8a00ff;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f6f1df;font-family:Tahoma,Arial,sans-serif}
+header{position:sticky;top:0;background:#090909ee;border-bottom:1px solid #493b12;padding:14px 4%;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.brand{font-size:25px;font-weight:bold;color:var(--gold);letter-spacing:2px}.brand small{display:block;font-size:11px;color:#eee;letter-spacing:1px}
+button{background:linear-gradient(120deg,var(--gold),#9b7415);border:0;border-radius:10px;padding:10px 15px;font-weight:bold;cursor:pointer;color:#080808}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 4%;border-bottom:1px solid #252015}
+nav button{background:#211b0b;color:var(--gold);border:1px solid #554416}
+nav button.active{background:var(--gold);color:#000}
+main{max-width:1100px;margin:22px auto;padding:0 16px}.hero{background:radial-gradient(circle at 15% 20%,#40106b 0,transparent 32%),linear-gradient(120deg,#17120a,#090909 60%,#310909);border:1px solid #70591d;border-radius:22px;padding:28px;margin-bottom:18px}
+h1{color:var(--gold);margin:0 0 8px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid #3a3019;border-radius:16px;padding:18px;min-height:120px}
+.card h3{margin:0 0 12px;color:var(--gold)}.num{font-size:25px;font-weight:bold;color:#fff;direction:ltr;text-align:right}
+.tag{display:inline-block;border:1px solid var(--purple);color:#d9baff;border-radius:30px;padding:4px 9px;font-size:12px;margin:3px}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.feed{margin-top:14px}.post{background:#141414;border:1px solid #332a17;border-radius:14px;padding:16px;margin:12px 0}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--gold),var(--purple));display:inline-grid;place-items:center;color:#000;font-weight:bold}
+.screen{display:none}.screen.active{display:block}.wallet{border-top:3px solid var(--gold)}
+input{background:#090909;border:1px solid #554416;color:#fff;border-radius:9px;padding:11px;width:100%;margin:6px 0}
+footer{text-align:center;color:#777;padding:30px}
+@media(max-width:600px){.brand{font-size:19px}header{padding:12px}.hero{padding:20px}}
+</style></head>
+<body>
+<header><div class="brand">AILA-JOY<small>CONNECT • SHARE • ENJOY</small></div><div><span class="tag">USD</span><span class="tag">SDG</span><button onclick="show('login')">دخول</button></div></header>
+<nav id="nav">
+<button class="active" onclick="show('home',this)">الرئيسية</button><button onclick="show('wallets',this)">المحافظ</button><button onclick="show('live',this)">LIVE</button><button onclick="show('messages',this)">الدردشة</button><button onclick="show('store',this)">المتجر</button><button onclick="show('admin',this)">إدارة المالك</button>
+</nav>
+<main>
+<section id="home" class="screen active">
+<div class="hero"><span class="tag">منصة اجتماعية متكاملة</span><h1>مرحباً بك في AILA-JOY</h1><p>تواصل، شارك لحظاتك، تابع البثوث المباشرة واكتشف المتاجر والمحتوى.</p><button onclick="show('messages')">ابدأ محادثة</button> <button onclick="show('live')">استكشف البث المباشر</button></div>
+<div class="grid"><div class="card"><h3>القصص</h3><p class="muted">قصص الأصدقاء والمتابعين تظهر هنا.</p></div><div class="card"><h3>ريلز</h3><p class="muted">فيديوهات قصيرة مع إعجاب وتعليق ومشاركة.</p></div><div class="card"><h3>المجموعات</h3><p class="muted">مجتمعات عامة وخاصة ومحادثات جماعية.</p></div></div>
+<div class="feed"><div class="post"><div class="row"><div><span class="avatar">AJ</span> <b>مجتمع AILA-JOY</b></div><span class="tag">منشور تجريبي للمعاينة</span></div><p>هذه مساحة المنشورات: نصوص وصور وفيديوهات وتعليقات وإعجابات ومشاركة.</p><button>إعجاب ♡</button> <button>تعليق</button> <button>مشاركة</button></div></div>
+</section>
+<section id="wallets" class="screen"><div class="hero"><h1>المحافظ الإلكترونية</h1><p>أرصدة منفصلة حسب العملة ومصدر الأرباح. الأرقام أدناه تعريفية للمعاينة وليست أرصدة فعلية.</p></div>
+<div class="grid"><div class="card wallet"><h3>محفظة المستخدم الأصلية</h3><div class="num">0000000</div><p class="muted">رقم افتراضي للعرض • USD / SDG</p><button>تحويل</button> <button>سجل العمليات</button></div><div class="card wallet"><h3>محفظة أرباح الهدايا</h3><p>أرباح LIVE والهدايا منفصلة عن الرصيد الأصلي.</p><button>طلب تحويل للأصلية</button></div><div class="card wallet"><h3>حساب المالك بالدولار</h3><div class="num">0000001</div><p class="muted">دفتر أرباح التحويلات + دفتر أرباح LIVE</p></div><div class="card wallet"><h3>حساب المالك بالجنيه السوداني</h3><div class="num">0000002</div><p class="muted">دفتر أرباح التحويلات + دفتر أرباح LIVE</p></div></div></section>
+<section id="live" class="screen"><div class="hero"><h1>البث المباشر LIVE</h1><p>مشاهدة البث، التعليقات الفورية، الضيوف، وإرسال الهدايا الافتراضية.</p><button>بدء بث (يتطلب تفعيل خدمة البث)</button></div><div class="grid"><div class="card"><h3>هدايا البث</h3><span class="tag">وردة</span><span class="tag">قلب</span><span class="tag">تاج</span><span class="tag">نجمة</span></div><div class="card"><h3>الأرباح</h3><p class="muted">تُسجل العمولة وصافي أرباح المنشئ في دفتر مستقل.</p></div></div></section>
+<section id="messages" class="screen"><div class="hero"><h1>الرسائل والمجموعات</h1><p>دردشة فردية وجماعية، ملفات وصور ورسائل صوتية، مع مكالمات صوت وفيديو.</p></div><div class="card"><h3>بدء محادثة</h3><input placeholder="ابحث باسم المستخدم أو رقم الحساب"><button>بحث</button></div></section>
+<section id="store" class="screen"><div class="hero"><h1>متجر AILA-JOY</h1><p>اكتشف المنتجات والمتاجر والبائعين المعتمدين.</p></div><div class="grid"><div class="card"><h3>منتجات مميزة</h3><p class="muted">ستظهر المنتجات المعتمدة هنا.</p></div><div class="card"><h3>سلة المشتريات</h3><p class="muted">الطلبات والدفع بالمحفظة وفق إعدادات المالك.</p></div></div></section>
+<section id="admin" class="screen"><div class="hero"><h1>لوحة تحكم المالك</h1><p>واجهة تصورّية. الوصول الفعلي يجب حمايته بالمصادقة والصلاحيات على الخادم.</p></div><div class="grid"><div class="card"><h3>إدارة المستخدمين</h3><p>حسابات، حظر، توثيق، بلاغات.</p></div><div class="card"><h3>الإعدادات المالية</h3><p>رسوم التحويل، عمولات LIVE، سعر الصرف.</p></div><div class="card"><h3>الاشتراكات</h3><p>الباقات والأسعار والمدة والمميزات.</p></div><div class="card"><h3>التقارير</h3><p>أرباح USD وSDG حسب المصدر.</p></div></div></section>
+<section id="login" class="screen"><div class="hero"><h1>تسجيل الدخول</h1><input placeholder="البريد الإلكتروني"><input placeholder="كلمة المرور" type="password"><button>تسجيل الدخول (واجهة معاينة)</button></div></section>
+</main><footer>AILA-JOY • CONNECT • SHARE • ENJOY<br>هذه نسخة معاينة للواجهات وليست نظاماً مالياً أو اجتماعياً منشوراً.</footer>
+<script>
+function show(id,btn){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));if(btn)btn.classList.add('active');}
+</script></body></html>
